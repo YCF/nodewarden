@@ -1494,7 +1494,17 @@ Object.assign(zhCN, {
   "txt_open_vault": "打开密码库",
   "txt_check_password_breach": "检查泄露",
   "txt_password_not_found_in_breaches": "未在泄露密码库中发现",
-  "txt_password_security_check_failed": "无法完成泄露检查。"
+  "txt_password_security_check_failed": "无法完成泄露检查。",
+  "txt_ble_hid_connect": "连接蓝牙设备",
+  "txt_ble_hid_disconnect": "断开连接",
+  "txt_ble_hid_reconnect": "重新连接设备",
+  "txt_ble_hid_output_to_pc": "输出到电脑",
+  "txt_ble_hid_otp_label": "6 位验证码",
+  "txt_ble_hid_verify": "验证",
+  "txt_ble_hid_auto_enter": "自动回车",
+  "txt_ble_hid_panel_title": "蓝牙输入桥",
+  "txt_ble_hid_stop": "停止",
+  "txt_ble_hid_retry": "重试输入",
 });
 
 export default zhCN;

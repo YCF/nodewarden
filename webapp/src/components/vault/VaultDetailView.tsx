@@ -1,7 +1,8 @@
 import { createPortal } from 'preact/compat';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
-import { AlertTriangle, Archive, Clipboard, Download, Eye, EyeOff, ExternalLink, Folder, Paperclip, Pencil, RefreshCw, RotateCcw, ShieldCheck, ShieldAlert, Trash2, X } from 'lucide-preact';
+import { AlertTriangle, Archive, Clipboard, Download, Eye, EyeOff, ExternalLink, Folder, MonitorSmartphone, Paperclip, Pencil, RefreshCw, RotateCcw, ShieldCheck, ShieldAlert, Trash2, X } from 'lucide-preact';
 import { useDialogLifecycle } from '@/components/ConfirmDialog';
+import { sendTextToPc } from '@/lib/ble-hid-bridge';
 import { looksLikeCipherString } from '@/lib/app-support';
 import type { TotpCodeResult } from '@/lib/crypto';
 import { checkPasswordLeaked, type PasswordBreachResult } from '@/lib/password-security';
@@ -48,6 +49,14 @@ interface VaultDetailViewProps {
   onUnarchive: (cipher: Cipher) => void | Promise<void>;
 }
 
+function OutputToPcButton(props: { value: string }) {
+  return (
+    <button type="button" className="btn btn-secondary small" onClick={() => void sendTextToPc(props.value)}>
+      <MonitorSmartphone size={14} className="btn-icon" /> {t('txt_ble_hid_output_to_pc')}
+    </button>
+  );
+}
+
 function totpProgress(live: TotpCodeResult | null): number {
   const period = Math.max(1, live?.period || 30);
   return live ? Math.max(0, Math.min(period, live.remain)) / period : 0;
@@ -77,6 +86,7 @@ function PasswordHistoryDialog(props: {
                 <button type="button" className="btn btn-secondary small password-history-copy-btn" onClick={() => copyToClipboard(entry.password)}>
                   <Clipboard size={16} />
                 </button>
+                <OutputToPcButton value={entry.password} />
               </div>
               <div className="password-history-value">{entry.password}</div>
               <div className="password-history-time">{formatHistoryTime(entry.lastUsedDate)}</div>
@@ -196,6 +206,7 @@ export default function VaultDetailView(props: VaultDetailViewProps) {
                   <button type="button" className="btn btn-secondary small" onClick={() => copyToClipboard(props.selectedCipher.login?.decUsername || '')}>
                     <Clipboard size={14} className="btn-icon" /> {t('txt_copy')}
                   </button>
+                  <OutputToPcButton value={props.selectedCipher.login?.decUsername || ''} />
                 </div>
               </div>
               <div className="kv-row">
@@ -211,6 +222,7 @@ export default function VaultDetailView(props: VaultDetailViewProps) {
                   <button type="button" className="btn btn-secondary small" onClick={() => copyToClipboard(props.selectedCipher.login?.decPassword || '')}>
                     <Clipboard size={14} className="btn-icon" /> {t('txt_copy')}
                   </button>
+                  <OutputToPcButton value={props.selectedCipher.login?.decPassword || ''} />
                   <button type="button" className="btn btn-secondary small" disabled={checkingBreach || !props.selectedCipher.login?.decPassword} onClick={() => void checkBreach()}>
                     {checkingBreach ? <RefreshCw size={14} className="btn-icon spin" /> : <ShieldCheck size={14} className="btn-icon" />}
                     {checkingBreach ? t('txt_checking_password_security') : t('txt_check_password_breach')}
@@ -258,6 +270,7 @@ export default function VaultDetailView(props: VaultDetailViewProps) {
                     <button type="button" className="btn btn-secondary small" onClick={() => copyToClipboard(props.totpLive?.code || '')}>
                       <Clipboard size={14} className="btn-icon" /> {t('txt_copy')}
                     </button>
+                    <OutputToPcButton value={props.totpLive?.code || ''} />
                   </div>
                 </div>
               )}
@@ -294,6 +307,7 @@ export default function VaultDetailView(props: VaultDetailViewProps) {
                       <button type="button" className="btn btn-secondary small" onClick={() => copyToClipboard(value)}>
                         <Clipboard size={14} className="btn-icon" /> {t('txt_copy')}
                       </button>
+                      <OutputToPcButton value={value} />
                     </div>}
                   </div>
                 );
@@ -351,6 +365,7 @@ export default function VaultDetailView(props: VaultDetailViewProps) {
                   <button type="button" className="btn btn-secondary small" onClick={() => copyToClipboard(props.selectedCipher.sshKey?.decPrivateKey || '')}>
                     <Clipboard size={14} className="btn-icon" /> {t('txt_copy')}
                   </button>
+                  <OutputToPcButton value={props.selectedCipher.sshKey?.decPrivateKey || ''} />
                 </div>
               </div>
               <div className="kv-row">
@@ -364,6 +379,7 @@ export default function VaultDetailView(props: VaultDetailViewProps) {
                   <button type="button" className="btn btn-secondary small" onClick={() => copyToClipboard(props.selectedCipher.sshKey?.decPublicKey || '')}>
                     <Clipboard size={14} className="btn-icon" /> {t('txt_copy')}
                   </button>
+                  <OutputToPcButton value={props.selectedCipher.sshKey?.decPublicKey || ''} />
                 </div>
               </div>
               <div className="kv-row">
@@ -377,6 +393,7 @@ export default function VaultDetailView(props: VaultDetailViewProps) {
                   <button type="button" className="btn btn-secondary small" onClick={() => copyToClipboard(props.selectedCipher.sshKey?.decFingerprint || '')}>
                     <Clipboard size={14} className="btn-icon" /> {t('txt_copy')}
                   </button>
+                  <OutputToPcButton value={props.selectedCipher.sshKey?.decFingerprint || ''} />
                 </div>
               </div>
             </div>
@@ -466,6 +483,7 @@ export default function VaultDetailView(props: VaultDetailViewProps) {
                             <button type="button" className="btn btn-secondary small" onClick={() => copyToClipboard(rawValue)}>
                               <Clipboard size={14} className="btn-icon" /> {t('txt_copy')}
                             </button>
+                            {rawValue && <OutputToPcButton value={rawValue} />}
                           </div>
                         </div>
                       </div>
@@ -493,6 +511,7 @@ export default function VaultDetailView(props: VaultDetailViewProps) {
                         <button type="button" className="btn btn-secondary small" onClick={() => copyToClipboard(rawValue)}>
                           <Clipboard size={14} className="btn-icon" /> {t('txt_copy')}
                         </button>
+                        {rawValue && <OutputToPcButton value={rawValue} />}
                         </div>
                       </div>
                     </div>

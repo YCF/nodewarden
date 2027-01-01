@@ -1457,6 +1457,16 @@ const fr: Record<string, string> = {
   "txt_ip_address": "Adresse IP",
   "txt_create_subfolder": "Créer un sous-dossier",
   "txt_nested_folder_help": "Utilisez / pour imbriquer des dossiers, par exemple Travail/Messagerie. Créez d’abord le dossier parent. Renommer un dossier ne renomme pas ses sous-dossiers.",
+  "txt_ble_hid_connect": "Connecter Bluetooth",
+  "txt_ble_hid_disconnect": "Déconnecter",
+  "txt_ble_hid_reconnect": "Reconnecter",
+  "txt_ble_hid_output_to_pc": "Envoyer au PC",
+  "txt_ble_hid_otp_label": "Code à 6 chiffres",
+  "txt_ble_hid_verify": "Vérifier",
+  "txt_ble_hid_auto_enter": "Entrée auto",
+  "txt_ble_hid_panel_title": "Pont HID Bluetooth",
+  "txt_ble_hid_stop": "Arrêter",
+  "txt_ble_hid_retry": "Réessayer",
 };
 
 Object.assign(fr, {

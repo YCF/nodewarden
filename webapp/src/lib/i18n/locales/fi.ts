@@ -1457,6 +1457,16 @@ const fi: Record<string, string> = {
   "txt_ip_address": "IP-osoite",
   "txt_create_subfolder": "Luo alikansio",
   "txt_nested_folder_help": "Luo sisäkkäisiä kansioita merkillä /, esim. Työ/Sähköposti. Luo ensin yläkansio. Kansion nimeäminen uudelleen ei nimeä sen alikansioita uudelleen.",
+  "txt_ble_hid_connect": "Yhdistä Bluetooth",
+  "txt_ble_hid_disconnect": "Katkaise yhteys",
+  "txt_ble_hid_reconnect": "Yhdistä uudelleen",
+  "txt_ble_hid_output_to_pc": "Lähetä PC:lle",
+  "txt_ble_hid_otp_label": "6-numeroinen koodi",
+  "txt_ble_hid_verify": "Vahvista",
+  "txt_ble_hid_auto_enter": "Automaattinen Enter",
+  "txt_ble_hid_panel_title": "Bluetooth HID -silta",
+  "txt_ble_hid_stop": "Pysäytä",
+  "txt_ble_hid_retry": "Yritä uudelleen",
 };
 
 Object.assign(fi, {

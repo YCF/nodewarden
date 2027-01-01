@@ -1541,7 +1541,17 @@ const ar: Record<string, string> = {
   "txt_open_vault": "فتح الخزنة",
   "txt_check_password_breach": "فحص الاختراق",
   "txt_password_not_found_in_breaches": "غير موجود في قاعدة بيانات الاختراق",
-  "txt_password_security_check_failed": "تعذّر إكمال فحص الاختراق."
+  "txt_password_security_check_failed": "تعذّر إكمال فحص الاختراق.",
+  "txt_ble_hid_connect": "اتصال Bluetooth",
+  "txt_ble_hid_disconnect": "قطع الاتصال",
+  "txt_ble_hid_reconnect": "إعادة الاتصال",
+  "txt_ble_hid_output_to_pc": "إرسال إلى الكمبيوتر",
+  "txt_ble_hid_otp_label": "رمز من 6 أرقام",
+  "txt_ble_hid_verify": "تحقق",
+  "txt_ble_hid_auto_enter": "إدخال تلقائي",
+  "txt_ble_hid_panel_title": "جسر Bluetooth HID",
+  "txt_ble_hid_stop": "إيقاف",
+  "txt_ble_hid_retry": "إعادة الإدخال",
 };
 
 export default ar;

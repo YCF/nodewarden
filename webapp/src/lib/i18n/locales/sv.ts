@@ -1457,6 +1457,16 @@ const sv: Record<string, string> = {
   "txt_ip_address": "IP-adress",
   "txt_create_subfolder": "Skapa undermapp",
   "txt_nested_folder_help": "Använd / för att skapa nästlade mappar, t.ex. Arbete/E-post. Skapa först den överordnade mappen. Att byta namn på en mapp ändrar inte namnen på dess undermappar.",
+  "txt_ble_hid_connect": "Anslut Bluetooth",
+  "txt_ble_hid_disconnect": "Koppla från",
+  "txt_ble_hid_reconnect": "Återanslut",
+  "txt_ble_hid_output_to_pc": "Skicka till PC",
+  "txt_ble_hid_otp_label": "6-siffrig kod",
+  "txt_ble_hid_verify": "Verifiera",
+  "txt_ble_hid_auto_enter": "Automatisk Enter",
+  "txt_ble_hid_panel_title": "Bluetooth HID-brygga",
+  "txt_ble_hid_stop": "Stoppa",
+  "txt_ble_hid_retry": "Försök igen",
 };
 
 Object.assign(sv, {

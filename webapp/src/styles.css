@@ -8,6 +8,7 @@
 @import './styles/vault.css';
 @import './styles/management.css';
 @import './styles/overlays.css';
+@import './styles/ble-hid.css';
 @import './styles/motion.css';
 @import './styles/skeleton.css';
 @import './styles/responsive.css';

@@ -1457,6 +1457,16 @@ const ru: Record<string, string> = {
   "txt_auth_request_missing_public_key": "В запросе входа с устройства отсутствует открытый ключ",
   "txt_create_subfolder": "Создать подпапку",
   "txt_nested_folder_help": "Используйте / для вложенных папок, например Работа/Почта. Сначала создайте родительскую папку. Переименование папки не переименовывает её подпапки.",
+  "txt_ble_hid_connect": "Подключить Bluetooth",
+  "txt_ble_hid_disconnect": "Отключить",
+  "txt_ble_hid_reconnect": "Подключить снова",
+  "txt_ble_hid_output_to_pc": "Вывести на ПК",
+  "txt_ble_hid_otp_label": "6-значный код",
+  "txt_ble_hid_verify": "Проверить",
+  "txt_ble_hid_auto_enter": "Авто Enter",
+  "txt_ble_hid_panel_title": "Bluetooth HID-мост",
+  "txt_ble_hid_stop": "Стоп",
+  "txt_ble_hid_retry": "Повторить ввод",
 };
 
 Object.assign(ru, {

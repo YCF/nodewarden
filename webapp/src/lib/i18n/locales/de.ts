@@ -1457,6 +1457,16 @@ const de: Record<string, string> = {
   "txt_ip_address": "IP-Adresse",
   "txt_create_subfolder": "Unterordner erstellen",
   "txt_nested_folder_help": "Mit / Ordner verschachteln, z. B. Arbeit/E-Mail. Erstellen Sie zuerst den übergeordneten Ordner. Das Umbenennen eines Ordners benennt seine Unterordner nicht um.",
+  "txt_ble_hid_connect": "Bluetooth verbinden",
+  "txt_ble_hid_disconnect": "Trennen",
+  "txt_ble_hid_reconnect": "Erneut verbinden",
+  "txt_ble_hid_output_to_pc": "An PC senden",
+  "txt_ble_hid_otp_label": "6-stelliger Code",
+  "txt_ble_hid_verify": "Bestätigen",
+  "txt_ble_hid_auto_enter": "Automatisch Enter",
+  "txt_ble_hid_panel_title": "Bluetooth-HID-Brücke",
+  "txt_ble_hid_stop": "Stopp",
+  "txt_ble_hid_retry": "Eingabe wiederholen",
 };
 
 Object.assign(de, {

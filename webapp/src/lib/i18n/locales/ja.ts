@@ -1541,7 +1541,17 @@ const ja: Record<string, string> = {
   "txt_open_vault": "保管庫を開く",
   "txt_check_password_breach": "漏洩をチェック",
   "txt_password_not_found_in_breaches": "漏洩データベースには見つかりませんでした",
-  "txt_password_security_check_failed": "漏洩チェックを完了できませんでした。"
+  "txt_password_security_check_failed": "漏洩チェックを完了できませんでした。",
+  "txt_ble_hid_connect": "Bluetooth デバイスに接続",
+  "txt_ble_hid_disconnect": "切断",
+  "txt_ble_hid_reconnect": "再接続",
+  "txt_ble_hid_output_to_pc": "PC に出力",
+  "txt_ble_hid_otp_label": "6 桁の認証コード",
+  "txt_ble_hid_verify": "認証",
+  "txt_ble_hid_auto_enter": "自動 Enter",
+  "txt_ble_hid_panel_title": "Bluetooth HID ブリッジ",
+  "txt_ble_hid_stop": "停止",
+  "txt_ble_hid_retry": "再入力",
 };
 
 export default ja;

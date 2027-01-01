@@ -3,6 +3,7 @@ import type { ComponentChildren } from 'preact';
 import { useState } from 'preact/hooks';
 import { Link } from 'wouter';
 import AppMainRoutes from '@/components/AppMainRoutes';
+import BleHidBridgeControl from '@/components/BleHidBridgeControl';
 import NetworkStatusBadge from '@/components/NetworkStatusBadge';
 import ThemeSwitch from '@/components/ThemeSwitch';
 import type { AppMainRoutesProps } from '@/components/AppMainRoutes';
@@ -178,6 +179,7 @@ export default function AppAuthenticatedShell(props: AppAuthenticatedShellProps)
           </div>
           <div className="topbar-actions">
             <NetworkStatusBadge />
+            <BleHidBridgeControl />
             <div className="user-chip">
               <ShieldUser size={16} />
               <span>{props.profile?.email}</span>

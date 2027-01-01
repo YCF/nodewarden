@@ -1457,6 +1457,16 @@ const es: Record<string, string> = {
   "txt_auth_request_missing_public_key": "La solicitud de inicio de sesión con dispositivo no incluye una clave pública",
   "txt_create_subfolder": "Crear subcarpeta",
   "txt_nested_folder_help": "Use / para anidar carpetas, p. ej. Trabajo/Correo. Cree primero la carpeta principal. Cambiar el nombre de una carpeta no cambia el de sus subcarpetas.",
+  "txt_ble_hid_connect": "Conectar Bluetooth",
+  "txt_ble_hid_disconnect": "Desconectar",
+  "txt_ble_hid_reconnect": "Reconectar",
+  "txt_ble_hid_output_to_pc": "Enviar al PC",
+  "txt_ble_hid_otp_label": "Código de 6 dígitos",
+  "txt_ble_hid_verify": "Verificar",
+  "txt_ble_hid_auto_enter": "Enter automático",
+  "txt_ble_hid_panel_title": "Puente HID Bluetooth",
+  "txt_ble_hid_stop": "Detener",
+  "txt_ble_hid_retry": "Reintentar",
 };
 
 Object.assign(es, {

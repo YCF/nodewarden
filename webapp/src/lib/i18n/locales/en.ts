@@ -1544,7 +1544,17 @@ Object.assign(en, {
   "txt_open_vault": "Open vault",
   "txt_check_password_breach": "Check breach",
   "txt_password_not_found_in_breaches": "Not found in the breach database",
-  "txt_password_security_check_failed": "The breach check could not be completed."
+  "txt_password_security_check_failed": "The breach check could not be completed.",
+  "txt_ble_hid_connect": "Connect Bluetooth Device",
+  "txt_ble_hid_disconnect": "Disconnect",
+  "txt_ble_hid_reconnect": "Reconnect Device",
+  "txt_ble_hid_output_to_pc": "Send to PC",
+  "txt_ble_hid_otp_label": "6-digit verification code",
+  "txt_ble_hid_verify": "Verify",
+  "txt_ble_hid_auto_enter": "Auto Enter",
+  "txt_ble_hid_panel_title": "Bluetooth HID Bridge",
+  "txt_ble_hid_stop": "Stop",
+  "txt_ble_hid_retry": "Retry Input",
 });
 
 export default en;

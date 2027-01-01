@@ -126,7 +126,7 @@
   }
 
   .topbar-actions .user-chip,
-  .topbar-actions > .btn:not(.mobile-sidebar-toggle):not(.mobile-lock-btn),
+  .topbar-actions > .btn:not(.mobile-sidebar-toggle):not(.mobile-lock-btn):not(.ble-bridge-connect-btn):not(.ble-bridge-panel-btn),
   .topbar-actions > .theme-switch-wrap {
     @apply hidden;
   }
@@ -143,7 +143,9 @@
   }
 
   .mobile-sidebar-toggle,
-  .mobile-lock-btn {
+  .mobile-lock-btn,
+  .ble-bridge-connect-btn,
+  .ble-bridge-panel-btn {
     @apply inline-flex h-9 w-9 min-w-9 justify-center gap-0 rounded-xl p-0 text-[0px];
     background: color-mix(in srgb, var(--panel) 88%, transparent);
     border-color: var(--line);
@@ -151,7 +153,9 @@
   }
 
   .mobile-sidebar-toggle .btn-icon,
-  .mobile-lock-btn .btn-icon {
+  .mobile-lock-btn .btn-icon,
+  .ble-bridge-connect-btn .btn-icon,
+  .ble-bridge-panel-btn .btn-icon {
     @apply m-0;
   }
 

@@ -1542,6 +1542,16 @@ const zhTW: Record<string, string> = {
   "txt_password_security_check_failed": "無法完成外洩檢查。",
   "txt_create_subfolder": "建立子資料夾",
   "txt_nested_folder_help": "使用 / 建立多層目錄，例如 工作/郵件。請先建立父資料夾。重新命名資料夾不會同時重新命名其子資料夾。",
+  "txt_ble_hid_connect": "連線藍牙裝置",
+  "txt_ble_hid_disconnect": "中斷連線",
+  "txt_ble_hid_reconnect": "重新連線裝置",
+  "txt_ble_hid_output_to_pc": "輸出到電腦",
+  "txt_ble_hid_otp_label": "6 位驗證碼",
+  "txt_ble_hid_verify": "驗證",
+  "txt_ble_hid_auto_enter": "自動換行",
+  "txt_ble_hid_panel_title": "藍牙輸入橋",
+  "txt_ble_hid_stop": "停止",
+  "txt_ble_hid_retry": "重試輸入",
 };
 
 export default zhTW;
